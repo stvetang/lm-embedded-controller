@@ -179,6 +179,9 @@ int main(void)
             sensor_value = read_sensor();
         }
 
+        if (sensor_value < 0) sensor_value = 0;
+        if (sensor_value > 100) sensor_value = 100;
+        
         float target = (float)sensor_value;
         float error = target - actuator_position;
         actuator_position += GAIN * error;
