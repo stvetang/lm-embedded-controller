@@ -30,9 +30,8 @@ This project implements a closed-loop control system: an STM32 reads a real anal
 
 ## Setup
 
-1. Open `firmware/` in VS Code with the PlatformIO extension installed.
-2. Build and upload to an STM32 Nucleo-32 F303K8 board (flash via PlatformIO, or manually via STM32CubeProgrammer using the generated `.elf` if your OpenOCD/ST-Link setup has connection issues).
-3. Connect a real or simulated analog voltage source (0-3.3V) to pin PA0.
-4. Install harness dependencies: `pip install pyserial`
-5. Update the `PORT` variable in `harness/harness.py` to match your board's COM port.
-6. Run `python harness.py` from the `harness/` folder.
+1. Build and upload to an STM32 Nucleo-32 F303K8 board (flash via PlatformIO, or manually via STM32CubeProgrammer using the generated `.elf` if your OpenOCD/ST-Link setup has connection issues).
+2. Connect a real or simulated analog voltage source (0-3.3V) to pin PA0.
+3. Install harness dependencies: `pip install pyserial`
+4. Update the `PORT` variable in `harness/harness.py` to match your board's COM port.
+5. Run `python harness.py` from the `harness/` folder.
