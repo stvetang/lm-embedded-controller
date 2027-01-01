@@ -44,7 +44,7 @@ def check_convergence(samples):
         )
         if (close_count / len(window)) >= CONVERGENCE_MIN_FRACTION:
             return True
-        return False
+    return False
 
 
 def run_checks(samples, label):
